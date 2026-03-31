@@ -1,0 +1,65 @@
+insert into player (player_name, player_username, player_password) values('The-Player1', 'player1', 'player-1');
+insert into player (player_name, player_username, player_password) values('The-Player2', 'player2', 'player-2');
+insert into player (player_name, player_username, player_password) values('BananaEater', 'banana123', 'chocolate');
+insert into player (player_name, player_username, player_password) values('PrincePeach', 'peaches123', 'gumba123');
+
+insert into element (element_name, element_id_stronger_than_id) values( 'Water', 2);
+insert into element (element_name, element_id_stronger_than_id) values( 'Fire', 3);
+insert into element (element_name, element_id_stronger_than_id) values( 'Earth', 4);
+insert into element (element_name, element_id_stronger_than_id) values( 'Thunder', 1);
+
+insert into cardstatus (cardstatus_name) values('Deck');
+insert into cardstatus (cardstatus_name) values('Player hand');
+insert into cardstatus (cardstatus_name) values('Trash');
+insert into cardstatus (cardstatus_name) values('Played');
+
+insert into card_ (card_number, card_element_id) values(0, 1);
+insert into card_ (card_number, card_element_id) values(1, 1);
+insert into card_ (card_number, card_element_id) values(2, 1);
+insert into card_ (card_number, card_element_id) values(3, 1);
+insert into card_ (card_number, card_element_id) values(4, 1);
+insert into card_ (card_number, card_element_id) values(5, 1);
+insert into card_ (card_number, card_element_id) values(6, 1);
+insert into card_ (card_number, card_element_id) values(7, 1);
+insert into card_ (card_number, card_element_id) values(8, 1);
+insert into card_ (card_number, card_element_id) values(9, 1);
+insert into card_ (card_number, card_element_id) values(10, 1);
+insert into card_ (card_number, card_element_id) values(0, 2);
+insert into card_ (card_number, card_element_id) values(1, 2);
+insert into card_ (card_number, card_element_id) values(2, 2);
+insert into card_ (card_number, card_element_id) values(3, 2);
+insert into card_ (card_number, card_element_id) values(4, 2);
+insert into card_ (card_number, card_element_id) values(5, 2);
+insert into card_ (card_number, card_element_id) values(6, 2);
+insert into card_ (card_number, card_element_id) values(7, 2);
+insert into card_ (card_number, card_element_id) values(8, 2);
+insert into card_ (card_number, card_element_id) values(9, 2);
+insert into card_ (card_number, card_element_id) values(10, 2);
+insert into card_ (card_number, card_element_id) values(0, 3);
+insert into card_ (card_number, card_element_id) values(1, 3);
+insert into card_ (card_number, card_element_id) values(2, 3);
+insert into card_ (card_number, card_element_id) values(3, 3);
+insert into card_ (card_number, card_element_id) values(4, 3);
+insert into card_ (card_number, card_element_id) values(5, 3);
+insert into card_ (card_number, card_element_id) values(6, 3);
+insert into card_ (card_number, card_element_id) values(7, 3);
+insert into card_ (card_number, card_element_id) values(8, 3);
+insert into card_ (card_number, card_element_id) values(9, 3);
+insert into card_ (card_number, card_element_id) values(10, 3);
+insert into card_ (card_number, card_element_id) values(0, 4);
+insert into card_ (card_number, card_element_id) values(1, 4);
+insert into card_ (card_number, card_element_id) values(2, 4);
+insert into card_ (card_number, card_element_id) values(3, 4);
+insert into card_ (card_number, card_element_id) values(4, 4);
+insert into card_ (card_number, card_element_id) values(5, 4);
+insert into card_ (card_number, card_element_id) values(6, 4);
+insert into card_ (card_number, card_element_id) values(7, 4);
+insert into card_ (card_number, card_element_id) values(8, 4);
+insert into card_ (card_number, card_element_id) values(9, 4);
+insert into card_ (card_number, card_element_id) values(10, 4);
+
+insert into matchstatus (matchstatus_name) values('Ongoing');
+insert into matchstatus (matchstatus_name) values('Finished');
+insert into matchstatus (matchstatus_name) values('Waiting');
+
+commit;

@@ -1,0 +1,20 @@
+.card-item {
+  border: 1px solid black;
+  border-radius: 10%;
+  padding: 10px;
+  margin: 10px;
+  width: 80px;
+  height: 115px;
+  cursor: pointer; /* Add this to indicate clickable */
+  background-color: lightgray; /* Add this for visual feedback */
+  transition: background-color 0.3s; /* Add smooth transition */
+}
+
+.card-item:hover {
+  background-color: gray; /* Add hover effect */
+}
+
+#card {
+  display: flex;
+  flex-direction: row;
+}

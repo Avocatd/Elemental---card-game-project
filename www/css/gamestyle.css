@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    height: 100vh;
+}
+#round {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    text-align: center;
+}
+#turn {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    text-align: center;
+}
+#trash {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+    text-align: center;
+}
+#cards-played {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    text-align: center;
+}
+#cards-played p{
+    line-height: 1.5;
+    display: inline-block;
+    vertical-align: middle;
+}
+#deck {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+    text-align: center;
+}
+#opponents {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    text-align: center;
+}
+#my-cards {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+    text-align: center;
+}
+.card-button {
+    margin: 5px;
+    padding: 10px;
+    border: 1px solid #333;
+    background-color: #ccc;
+    cursor: pointer;
+}
+.my-turn {
+    grid-column: 3 / 4;
+    grid-row: 1 / 2;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.opponent-turn {
+    grid-column: 3 / 4;
+    grid-row: 1 / 2;
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.card-item {
+    border: 1px solid black;
+    border-radius: 10%;
+    padding: 10px;
+    margin: 10px;
+    width: 80px;
+    height: 100px;
+    cursor: pointer; /* Add this to indicate clickable */
+    background-color: lightgray; /* Add this for visual feedback */
+    transition: background-color 0.3s; /* Add smooth transition */
+}
+
+.card-item:hover {
+    background-color: gray; /* Add hover effect */
+}
+  
+#card {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}

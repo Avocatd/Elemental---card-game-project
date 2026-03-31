@@ -1,0 +1,29 @@
+{
+  "name": "elementia",
+  "version": "1.0.0",
+  "description": "Web Project 2024",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build-project": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TomVic20849/Elementia.git"
+  },
+  "author": "André Rosado, Linh Doan, Tomás Vicente",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TomVic20849/Elementia/issues"
+  },
+  "homepage": "https://github.com/TomVic20849/Elementia#readme",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.20.0",
+    "nodemon": "^3.1.0"
+  },
+  "keywords": []
+}

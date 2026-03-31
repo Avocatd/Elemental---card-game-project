@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Game Match</title>
+    <link rel="stylesheet" href="./css/gamestyle.css">
+    
+    <script src="./javascript/game.js"></script>
+    <script src="./javascript/requests/playerRequests.js"></script>
+    <script src="./javascript/requests/cardRequests.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div id="round">
+            <p>Round: <span id="roundNumber"></span></p>
+        </div>
+        <div id="turn">
+            <p>Turn: <span id="turnNumber"></span></p>
+        </div>
+        <div id="trash">Trash</div>
+        <div id="cards-played">Cards Played</div>
+        <div id="deck">Deck<br>
+            <p>MatchID: <span id="matchID"></span></p>
+            <p>Player Name: <span id="playerID"></span></p>
+        </div>
+        <div id="opponents">Opponents</div>
+        
+        <div id="my-cards">Hand
+            <div id="card"></div>
+        </div>
+        <div id="turn-indicator" class="my-turn" style="display: none;">Your Turn</div>
+    </div>
+</body>
+</html>
